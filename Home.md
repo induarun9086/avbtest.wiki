@@ -1,10 +1,10 @@
 # Beaglebone AVB Stack
 
-This wiki provides all the details regarding the AVB (Audio Video Briding) Stack (i.e. a collection of software running in different layers to make the full functionality). It was developed on the Beaglebone black platform as part of the GSoC (Google Summer of Code) in the Beagleboard community.
+This Wiki provides all the details regarding the AVB (Audio Video Bridging) Stack (i.e. a collection of software running in different layers to make the full functionality). It was developed on the Beaglebone black platform as part of the GSoC (Google Summer of Code) in the Beagleboard community.
 
 ## Table of Contents
 
-* _Introduction_
+* _[[Introduction|Home#Introduction]]_
 * _Generalized Precision Time Protocol (gPTP)_
 * _Multiple Stream Reservation Protocol (MSRP)_
 * _Audio Video Transfer Protocol (AVTP)_
@@ -13,5 +13,21 @@ This wiki provides all the details regarding the AVB (Audio Video Briding) Stack
 * _Build Instructions_
 * _Demo_
 * _Future Work_
+
+## Introduction
+
+The AVB Stack is a collection of the following software 
+
+* gPTPd: <https://github.com/induarun9086/gPTPd>
+* AVB ALSA Virtual Driver: <https://github.com/induarun9086/beagleboard-linux/> 
+  (sound/driver/avb.c @4.4)
+
+which in turn implement the following AVB protocols
+
+* _Generalized Precision Time Protocol (gPTP)_
+* _Multiple Stream Reservation Protocol (MSRP)_
+* _Audio Video Transfer Protocol (AVTP)_
+
+This test application demonstrates how the different components can be used to execute AVB streaming.
 
 ## References
