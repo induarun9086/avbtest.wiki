@@ -5,15 +5,12 @@ This Wiki provides all the details regarding the AVB (Audio Video Bridging) Stac
 ## Table of Contents
 
 * _[[Introduction|Home#Introduction]]_
-* _[[Generalized Precision Time Protocol (gPTP)|1. Generalized Precision Time Protocol (gPTP)]]_
-* _[[Multiple Stream Reservation Protocol (MSRP)|2. Multiple Stream Reservation Protocol (MSRP)]]_
-* _[[Audio Video Transfer Protocol (AVTP)|3. Audio Video Transfer Protocol (AVTP)]]_
-* _[[gPTP demon|4. gPTP demon]]_
-* _[[AVB Virtual ALSA driver|5. AVB Virtual ALSA driver]]_
-* _[[Build Instructions|6. Build Instructions]]_
-* _[[Test Application|7. Test Application]]_
-* _[[Demo|8. Demo]]_
-* _[[Future Work|9. Future Work]]_
+* _[[gPTP demon|1. gPTP demon]]_
+* _[[AVB Virtual ALSA driver|2. AVB Virtual ALSA driver]]_
+* _[[Build Instructions|3. Build Instructions]]_
+* _[[Test Application|4. Test Application]]_
+* _[[Demo|5. Demo]]_
+* _[[Future Work|6. Future Work]]_
 * _[[References|Home#References]]_
 
 ## Introduction
