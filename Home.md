@@ -19,7 +19,7 @@ This Wiki provides all the details regarding the AVB (Audio Video Bridging) Stac
 The AVB Stack is a collection of the following software 
 
 * gPTPd: <https://github.com/induarun9086/gPTPd>
-* AVB ALSA Virtual Driver: <https://github.com/induarun9086/beagleboard-linux/> 
+* AVB ALSA Virtual Driver: <https://github.com/induarun9086/beagleboard-linux/>    
   (sound/driver/avb.c @4.4)
 
 which in turn implement the following AVB protocols
