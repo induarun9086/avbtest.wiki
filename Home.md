@@ -11,6 +11,7 @@ This Wiki provides all the details regarding the AVB (Audio Video Bridging) Stac
 * _gPTP demon_
 * _AVB Virtual ALSA driver_
 * _Build Instructions_
+* _Test Application_
 * _Demo_
 * _Future Work_
 
