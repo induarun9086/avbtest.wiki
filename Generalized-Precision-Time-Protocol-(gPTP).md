@@ -1,1 +1,1 @@
-# Generalized Precision Time Protocol (gPTP)
+## Generalized Precision Time Protocol (gPTP)
